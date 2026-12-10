@@ -1,0 +1,18 @@
+# 1. Create a virtual environment in your project folder
+python -m venv firewall_env
+
+# 2. Activate it
+
+# On Windows (PowerShell):
+.\firewall_env\Scripts\Activate.ps1
+
+# 3. Install your firewall packages cleanly inside it
+pip install scikit-learn datasets pandas joblib gradio
+
+from datasets import load_dataset
+
+ds = load_dataset(
+    "hlyn-labs/prompt-injection-judge-deberta-dataset",
+    split="train",
+    token="hf_your_token_here"
+)

@@ -1,0 +1,9 @@
+{
+  "train_samples": 359751,
+  "val_samples": 39973,
+  "roc_auc": 0.9887,
+  "precision": 0.9573,
+  "recall": 0.9405,
+  "f1_score": 0.9488,
+  "training_time_sec": 772.65
+}

@@ -1,0 +1,71 @@
+:root {
+  --color-canvas: #F7F6F2;
+  --color-paper: #FFFFFF;
+  --color-subtle: #FAF9F6;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-canvas);
+}
+
+.font-sans {
+  font-family: var(--font-sans);
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+.bg-canvas {
+  background-color: var(--color-canvas);
+}
+
+.bg-paper {
+  background-color: var(--color-paper);
+}
+
+.bg-subtle {
+  background-color: var(--color-subtle);
+}
+
+.shadow-card {
+  box-shadow: 0 1px 3px rgba(28, 25, 23, 0.03);
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-canvas);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D6D3D1;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #A8A29E;
+}
+
+/* Range Slider Accent */
+input[type="range"] {
+  accent-color: #292524;
+}
+
+/* Token Attribution Highlight Span */
+mark.trigger-mark {
+  background-color: #FFE4E6;
+  color: #881337;
+  border: 1px solid rgba(253, 164, 175, 0.8);
+  padding: 1px 4px;
+  border-radius: 4px;
+  margin: 0 2px;
+}
+    
